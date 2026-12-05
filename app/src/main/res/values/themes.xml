@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.LittleLemon" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#333333</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#495E57</item>
+    </style>
+</resources>

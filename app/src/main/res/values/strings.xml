@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Little Lemon Food Menu</string>
+    <string name="back_to_menu">Back to menu</string>
+    <string name="logo_description">Little Lemon logo</string>
+    <string name="our_menu">Our menu</string>
+    <string name="made_to_share">MADE TO SHARE. MADE WITH LOVE.</string>
+    <string name="restaurant_name">Little Lemon</string>
+    <string name="restaurant_location">Chicago</string>
+    <string name="restaurant_description">A family-owned Mediterranean restaurant, bringing traditional recipes and a fresh, modern twist to your table.</string>
+    <string name="hero_description">A colorful Greek salad with fresh vegetables and feta</string>
+    <string name="menu_intro">A little Mediterranean sunshine</string>
+    <string name="menu_subtitle">Fresh ingredients. Familiar favorites.</string>
+    <plurals name="dish_count"><item quantity="one">%1$d dish</item><item quantity="other">%1$d dishes</item></plurals>
+    <string name="dish_details">Dish details</string>
+    <string name="about_dish">About this dish</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="allergens">Contains: %1$s</string>
+    <string name="price_note">Price per serving Â· USD</string>
+    <string name="kitchen_note">From our kitchen</string>
+    <string name="kitchen_description">Prepared fresh with Mediterranean ingredients. Ask our team about dietary needs before ordering.</string>
+    <string name="dish_unavailable">This dish is unavailable</string>
+    <string name="dish_unavailable_body">Return to the menu to explore our dishes.</string>
+    <string name="search_dishes">Search dishes by name</string>
+    <string name="clear_search">Clear</string>
+    <string name="sort_by">Sort by: %1$s</string>
+    <string name="no_dishes_found">No dishes found. Try another name or category.</string>
+    <string name="loading_menu">Loading menu…</string>
+    <string name="menu_load_failed">Could not update the menu. Saved items remain available.</string>
+    <string name="retry">Retry</string>
+    <string name="description_not_provided">A description is not provided for this item.</string>
+    <string name="ingredients_not_provided">Ingredient information is not provided for this item.</string>
+    <string name="allergens_not_provided">Ask our team about allergens before ordering.</string>
+</resources>
